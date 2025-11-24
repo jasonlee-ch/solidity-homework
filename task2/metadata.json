@@ -1,0 +1,72 @@
+{
+  "name": "Celestial Taotie: Interstellar Behemoth",
+  "description": "From the ancient pages of *Shan Hai Jing* to the far reaches of the cosmic frontier—meet the Celestial Taotie, a reimagined mythical beast forged in stardust and cybernetic might. This NFT is a bridge between ancient Chinese mythology and intergalactic sci-fi, capturing the primal power of the legendary Taotie through a futuristic lens. At its core, the beast retains the iconic traits of the classic myth: a muscular sheep-like torso fused with a humanoid face, piercing eyes nested in its armpits (now glowing as holographic plasma orbs), and razor-sharp tiger teeth reinforced with titanium. Its human-like claws are upgraded to cybernetic talons, crackling with neon energy, while its form is draped in bioluminescent scales that shift between cosmic purple, starship silver, and nebula pink—each hue reflecting a different sector of the galaxy it guards. Floating amidst a swirling backdrop of star clusters, asteroid fields, and blockchain-shaped constellations, this Taotie is a cosmic guardian of digital legacy. The piece blends hyper-detailed 3D rendering with glitch art accents, nods to NFT’s blockchain roots through subtle crypto symbol engravings on its armor, and emits an otherworldly aura that glows brighter in virtual galleries. This Celestial Taotie isn’t just a collectible—it’s a statement. It represents the collision of ancient wisdom and technological innovation, a reminder that myths evolve just like the universes we explore. Whether you’re a fan of Chinese mythology, sci-fi, or boundary-pushing NFT art, this piece belongs in a collection that dares to transcend dimensions.",
+  "image": "https://sapphire-elderly-ape-128.mypinata.cloud/ipfs/bafybeidldisy4gguzbczu2ym72r6vn5admh6gylaf7u5azlzpur5wxchdi", 
+  "attributes": [
+    {
+      "trait_type": "Myth Origin",
+      "value": "Shan Hai Jing"
+    },
+    {
+      "trait_type": "Art Style",
+      "value": "Interstellar Sci-Fi"
+    },
+    {
+      "trait_type": "Resolution",
+      "value": "8K"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "1/1 Exclusive"
+    },
+    {
+      "trait_type": "Blockchain",
+      "value": "Ethereum"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Mythic Interstellar"
+    },
+    {
+      "trait_type": "Core Feature",
+      "value": "Sheep Body + Human Face"
+    },
+    {
+      "trait_type": "Special Detail",
+      "value": "Plasma Orb Eyes (Under Armpits)"
+    },
+    {
+      "trait_type": "Material",
+      "value": "Cybernetic Titanium + Bioluminescent Scales"
+    },
+    {
+      "trait_type": "Color Palette",
+      "value": "Cosmic Purple + Starship Silver + Nebula Pink"
+    }
+  ],
+  "properties": {
+    "category": "image",
+    "creators": [
+      {
+        "address": "0x3af6f73f8efc3a962441fe50dc465a46006f9b33",
+        "share": 100
+      }
+    ],
+    "files": [
+      {
+        "uri": "https://sapphire-elderly-ape-128.mypinata.cloud/ipfs/bafybeidldisy4gguzbczu2ym72r6vn5admh6gylaf7u5azlzpur5wxchdi",
+        "type": "image/png" 
+      }
+    ],
+    "unique_features": [
+      "Myth-Sci-Fi Fusion: Honors *Shan Hai Jing* lore while embracing futuristic worldbuilding",
+      "Ultra-Detailed Craftsmanship: Every scale, circuit, and cosmic particle rendered in 8K",
+      "Web3 Utility: Early access to future collection drops + community lore voting rights"
+    ],
+    "holder_benefits": [
+      "Exclusive access to future companion beasts and cosmic weapon skins",
+      "Voting rights in community-driven lore expansions",
+      "Genesis member status in the 'Mythic Interstellar' ecosystem"
+    ]
+  }
+}
